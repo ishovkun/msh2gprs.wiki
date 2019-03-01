@@ -13,11 +13,28 @@ Domain Flow Properties:
   domain:
     label: 9999992
     PORO: 0.2
-    PERM: 10
+    PERM: 10 # it is in milidarcies
 ```
 In this example the preprocessor with uniformly distribute porosity and permeability in the domain.
 Keep in mind that if there is no Physical label 9999992 in the .msh file, the program will throw an error.
 
 # Adding arbitrary keyswords
-
+The user is welcome to assign any arbitrary keywords he needs. Those will be treated as cell properties (as opposed to face properties computed from the geometry and permeability).
+An example extended config follows:
+```yaml
+Domain Flow Properties:
+  domain:
+    label: 9999992
+    PORO: 0.2
+    PERM: 10
+    SWAT: 0.0 # water saturation
+    ANY_PROPERTY_YOU_WANT: 30.0
+```
 # Formulas
+The beauty of the preprocessor is the the user can assign the properties as functions of other properties.
+This is possible through the muparser library (put a ref). For example, one can assign porosity as a funciton of 
+depth and the bulk density as a function of porosity (note that the keys "X", "Y", and "Z" are computed internally): 
+```yaml
+PORO: 0.1 - 1e-4*Z
+DENSITY: 2.71*(1-PORO) + 1*PORO
+```
