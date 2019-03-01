@@ -17,6 +17,8 @@ Dip is the angle (in degrees) between the coordinate in "length" direction and z
 a horizontal fracture.
 Strike is the angle (degrees) betwenn the coordinate in "length" direction and x axis. default is 0.
 Aperture and conductivity are used to compute flow properties.
+If they are not specified then the fracture is impermeable. Impermeable fractures
+can only be properly modeled with "projection" method.
 ```yaml
   fracture:
     type: Rectangle   # only rectangle fracs are supported
@@ -27,4 +29,12 @@ Aperture and conductivity are used to compute flow properties.
     strike: 140       # [degree]
     aperture: 5e-3    # [m]
     conductivity: 500 # [md-m]
+```
+
+# Additional entries
+Three additional entries can be specified for geomechanics.
+```yaml
+            cohesion: 0           # atmospheres
+            friction angle: 30    # degrees
+            dilation angle: 1e-6  # degrees
 ```
