@@ -7,6 +7,7 @@ msh2gprs currently supports only grid files in .msh format that is produced by G
 After generating your .msh and compiling msh2gprs you should be good to go to do your preprocessing.
 The main file that msh2gprs takes is the configuration file in .yaml or .json formats.
 Keep in mind that json files already do not support most of the capabilities and is soon to be deprecated.
+The output of the program is described here.
 
 ## Configuration file format
 Since json configs are destined to be gone this wiki contains the documentation for yaml files.
