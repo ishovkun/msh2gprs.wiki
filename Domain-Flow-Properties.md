@@ -38,3 +38,6 @@ depth and the bulk density as a function of porosity (note that the keys "X", "Y
 PORO: 0.1 - 1e-4*Z
 DENSITY: 2.71*(1-PORO) + 1*PORO
 ```
+It is very important that if you define a property through another one, you list the in the order of evaluation!!!!!
+!!!!!!
+!!!! yeah !!!!
