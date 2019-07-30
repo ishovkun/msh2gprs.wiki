@@ -17,4 +17,4 @@ The configuration file for msh2gprs consists of the following sections:
 - Domain Mechanical Properties (optional)
 - Embedded fractures (optional)
 - Boundary Conditions (optional)
-- Multiscale (optional, requires METIS installed)
+- Multiscale (optional, requires METIS installed, optionally CGAL installed)
