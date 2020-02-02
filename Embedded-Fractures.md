@@ -9,17 +9,20 @@ in a Naturally Fractured Reservoir Through Discrete Fracture Networks and Homoge
 Ţene et al., Projection-based Embedded Discrete Fracture Model, 2017
 
 # Simple config
-The config below describes an entry for a single embedded fracture.
+We support regular EDFM, pEDFM, and cEDFM for flow and Strong Discontinuity (SDA) for geomechanics.
 The "type" entry can currently only be equal to "Rectangle".
 The "center" entry describes the coordinates of the fracture center.
 "length" and "width" describe the two geometrical scales for the rectangle.
 Dip is the angle (in degrees) between the coordinate in "length" direction and z axis. default is 0, which is 
 a horizontal fracture.
-Strike is the angle (degrees) betwenn the coordinate in "length" direction and x axis. default is 0.
+Strike is the angle (degrees) between the coordinate in "length" direction and x axis. default is 0.
 Aperture and conductivity are used to compute flow properties.
 If they are not specified then the fracture is impermeable. Impermeable fractures
 can only be properly modeled with "projection" method.
+The config below describes an entry for a single embedded fracture.
 ```yaml
+Embedded Fractures :
+  method: compartmental
   fracture:
     type: Rectangle   # only rectangle fracs are supported
     center: [0, 0, 0] # x,y,z [m]
